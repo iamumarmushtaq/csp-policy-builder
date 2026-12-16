@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csp-policy-builder"
+version = "0.1.0"
+description = "Build a Content-Security-Policy header from a safe preset, with a note on every directive."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Umar Mushtaq" }]
+requires-python = ">=3.10"
+keywords = ["content-security-policy", "csp", "web-security", "nginx", "cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+
+[project.urls]
+Homepage = "https://github.com/iamumarmushtaq/csp-policy-builder"
+
+[project.scripts]
+csp-policy-builder = "csp_policy_builder:main"
+
+[tool.setuptools]
+py-modules = ["csp_policy_builder"]

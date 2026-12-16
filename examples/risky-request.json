@@ -1,0 +1,7 @@
+{
+  "preset": "static-site",
+  "allow": {
+    "script": ["'self'", "*", "'unsafe-inline'", "http://cdn.example.org", "cdn.example.com"],
+    "img": ["https:"]
+  }
+}

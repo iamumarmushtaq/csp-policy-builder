@@ -1,0 +1,11 @@
+{
+  "preset": "spa",
+  "allow": {
+    "img": ["images.example.com", "https://*.cdn.example.net"],
+    "connect": ["https://api.example.com", "wss://live.example.com"],
+    "font": ["fonts.gstatic.com"],
+    "style": ["fonts.googleapis.com"]
+  },
+  "report_uri": "https://example.com/csp-reports",
+  "report_to": "csp"
+}
